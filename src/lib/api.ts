@@ -5,7 +5,10 @@
  * request is retried; parallel requests share that refresh.
  */
 
-export const API_URL = (process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:4000/api/v1").replace(/\/$/, "");
+// Defaults to this app's own /api/v1, which next.config.ts proxies to the API (API_URL), so the
+// session cookies are first-party. A full URL here makes the browser call the API directly,
+// which only works when both are on the same site (e.g. localhost in development).
+export const API_URL = (process.env.NEXT_PUBLIC_API_URL || "/api/v1").replace(/\/$/, "");
 export const STOREFRONT_URL = (process.env.NEXT_PUBLIC_STOREFRONT_URL ?? "http://localhost:3000").replace(/\/$/, "");
 
 export class ApiError extends Error {
