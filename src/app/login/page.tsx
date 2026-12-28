@@ -13,7 +13,7 @@ export default function LoginPage() {
           <span className="font-display text-lg font-bold">AIIR Admin</span>
         </div>
         <div className="grid max-w-md gap-4">
-          <h1 className="font-display text-4xl leading-tight font-bold text-white">The back office for Ireland&rsquo;s commission-free AI marketplace.</h1>
+          <h1 className="font-display text-4xl leading-tight font-bold text-white">The back office for Ireland&rsquo;s commission-free AI SuperStore.</h1>
           <p className="text-[15px] leading-7 text-night-muted">
             Approve stores and products, keep orders moving, and answer the community, all from one daybook.
           </p>

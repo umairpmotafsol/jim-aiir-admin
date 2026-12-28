@@ -9,7 +9,7 @@ const jakarta = Plus_Jakarta_Sans({ variable: "--font-jakarta", subsets: ["latin
 
 export const metadata: Metadata = {
   title: { default: "AIIR Admin", template: "%s · AIIR Admin" },
-  description: "Back office for the AIIR marketplace.",
+  description: "Back office for the AIIR SuperStore.",
   robots: { index: false, follow: false },
 };
 
